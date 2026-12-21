@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyND878f8tNX+xap8K+mjsyB",
+      "authorship_tag": "ABX9TyNTJRpFIUuvblvE80ivk4lo",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -2616,6 +2616,17 @@
           ]
         }
       ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "uda dia bruh....heyyyyyyyy"
+      ],
+      "metadata": {
+        "id": "pkvDx3vQvWFI"
+      },
+      "execution_count": null,
+      "outputs": []
     }
   ]
 }
